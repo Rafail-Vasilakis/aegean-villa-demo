@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aegean Villa Direct — 24/7 AI Concierge &amp; Direct-Booking Demo</title>
+  <meta name="description" content="Interactive 24/7 multilingual AI concierge, direct-booking OTA savings calculator, and digital pre-arrival pass demo for boutique villas and suites in Greece.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="wordmark" href="#top">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>Aegean Villa Direct</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#concierge">AI Concierge</a>
+        <a href="#roi">Savings</a>
+        <a href="#prearrival">Pre-Arrival</a>
+        <a class="nav-cta" href="https://rafail-vasilakis.github.io/portfolio/" target="_blank" rel="noopener">Rafail Vasilakis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Hospitality Demo &middot; Cyclades &amp; Crete</div>
+          <h1>Turn late-night inquiries into <em>direct</em> villa stays.</h1>
+          <p class="lead">A 24/7 multilingual AI concierge and instant direct-booking layer that sits cleanly on top of Reserve-Online or WebHotelier, capturing guests before they book back on Booking.com.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#concierge">Test AI Concierge</a>
+            <a class="btn btn--outline" href="#prearrival">Try Pre-Arrival Pass</a>
+          </div>
+          <div class="trust-row">
+            <span>Works with Reserve-Online &amp; WebHotelier</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>EN / EL / FR Ready</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>No site rebuild</span>
+          </div>
+        </div>
+
+        <aside class="quote-card" aria-label="Direct stay and OTA savings calculator">
+          <div class="card-head">
+            <span class="card-title">Direct Stay &amp; OTA Savings</span>
+            <span class="pill-gold">0% OTA Commission</span>
+          </div>
+
+          <div class="form-grid">
+            <div class="field field--full">
+              <label for="villa-type">Suite or villa category</label>
+              <select id="villa-type">
+                <option value="suite">Sea-View Junior Suite (€340/night)</option>
+                <option value="pool" selected>Private Pool Villa (€620/night)</option>
+                <option value="caldera">Caldera Cliff Villa (€980/night)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nights">Nights</label>
+              <input id="nights" type="number" min="1" max="21" value="5">
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <input id="guests" type="number" min="1" max="8" value="2">
+            </div>
+            <div class="field field--full">
+              <label for="property-island">Destination</label>
+              <select id="property-island">
+                <option value="Santorini (Imerovigli / Fira)">Santorini (Imerovigli / Fira)</option>
+                <option value="Crete (Elounda / Chania)">Crete (Elounda / Chania)</option>
+                <option value="Milos (Adamas / Sarakiniko)">Milos (Adamas / Sarakiniko)</option>
+                <option value="Naxos &amp; Paros">Naxos &amp; Paros</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="perk-toggle">
+            <input id="include-transfer" type="checkbox" checked>
+            <span>Include complimentary arrival transfer as direct-booking perk</span>
+          </label>
+
+          <div class="summary-box">
+            <div>
+              <div id="direct-total" class="summary-price">€3,100</div>
+              <div id="direct-note" class="summary-note">Private Pool Villa &middot; 5 nights, 2 guests</div>
+            </div>
+            <div id="ota-saved" class="saved-badge">Saves €527 OTA fee</div>
+          </div>
+
+          <div class="summary-sub">
+            <span id="perk-summary">Direct perk: Free port/airport transfer + best-rate lock</span>
+          </div>
+
+          <a id="direct-request-btn" class="btn btn--primary btn--full" href="mailto:vasilakisrafail@gmail.com">Request Direct Availability</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band-ink" id="concierge">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <div class="eyebrow eyebrow--light">Interactive Demo</div>
+            <h2>24/7 Multilingual AI Guest Concierge</h2>
+            <p class="band-sub">Replies in seconds while reception is closed, answers specific policy and transfer questions in the guest's language, and hands warm leads straight to your WhatsApp or booking engine.</p>
+          </div>
+          <div class="lang-switch" role="group" aria-label="Concierge language">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="el" aria-pressed="false">ΕΛ</button>
+            <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          </div>
+        </div>
+
+        <div class="concierge-layout">
+          <div class="prompt-col" role="group" aria-label="Sample guest questions">
+            <div class="prompt-label">Try a real guest question</div>
+            <button type="button" class="prompt-btn" data-topic="transfer" aria-pressed="true"></button>
+            <button type="button" class="prompt-btn" data-topic="pool" aria-pressed="false"></button>
+            <button type="button" class="prompt-btn" data-topic="cancel" aria-pressed="false"></button>
+            <button type="button" class="prompt-btn" data-topic="late" aria-pressed="false"></button>
+            <button type="button" class="prompt-btn" data-topic="boat" aria-pressed="false"></button>
+          </div>
+
+          <div class="chat-panel" aria-live="polite">
+            <div class="chat-header">
+              <div class="chat-identity">
+                <span class="status-dot" aria-hidden="true"></span>
+                <div>
+                  <div class="chat-name">Villa Concierge Assistant</div>
+                  <div class="chat-sub">Demo property &middot; Instant response &lt;2s</div>
+                </div>
+              </div>
+              <span class="handoff-tag">WhatsApp Ready</span>
+            </div>
+
+            <div class="chat-thread" id="chat-thread">
+              <div class="msg msg--guest" id="guest-bubble"></div>
+              <div class="msg msg--ai">
+                <p id="ai-bubble"></p>
+                <div class="msg-meta" id="ai-meta"></div>
+              </div>
+            </div>
+
+            <form id="chat-form" class="chat-input-row">
+              <input id="chat-input" type="text" placeholder="Type a guest question (e.g. breakfast, parking, airport, pool)..." autocomplete="off">
+              <button type="submit" class="btn btn--gold">Ask</button>
+            </form>
+            <div class="chat-footer-note">
+              <span>Live production version trains on your exact villas, PDF policies, and room availability.</span>
+              <a id="wa-handoff-link" href="mailto:vasilakisrafail@gmail.com">Send to Reception &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roi-section" id="roi">
+      <div class="container">
+        <div class="roi-grid">
+          <div class="roi-intro">
+            <div class="eyebrow">Why Direct Pays Fast</div>
+            <h2>One or two direct stays cover the entire setup.</h2>
+            <p class="lead">At Cycladic and Cretan villa rates, Booking.com and Expedia take 15%–18% on every reservation. Even small shifts to direct booking compound quickly across peak season.</p>
+          </div>
+          <div class="roi-metrics">
+            <div class="metric-card">
+              <div class="metric-val" id="roi-one-booking">€527</div>
+              <div class="metric-lbl">Saved on 1 direct booking</div>
+              <div class="metric-sub" id="roi-one-sub">5 nights at €620/night (17% OTA fee)</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val" id="roi-season">€10,540</div>
+              <div class="metric-lbl">Saved across 20 direct stays</div>
+              <div class="metric-sub">Pure margin kept in-house each season</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">&lt; 2 sec</div>
+              <div class="metric-lbl">24/7 overnight reply time</div>
+              <div class="metric-sub">Zero missed US, UK &amp; EU inquiries</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section prearrival-section" id="prearrival">
+      <div class="container prearrival-grid">
+        <div>
+          <div class="eyebrow">Seamless Guest Experience</div>
+          <h2>Frictionless digital pre-arrival &amp; upsells</h2>
+          <p class="lead">Before guests land or dock, collect arrival times, transfer needs, and tailored experiences in one calm mobile step so reception stays effortless.</p>
+          <ul class="steps-list">
+            <li><span>01</span> Guest gets instant answers and books direct with a complimentary perk.</li>
+            <li><span>02</span> Guest confirms flight or ferry time and optional transfers or yacht day.</li>
+            <li><span>03</span> Your team receives a clean summary ready on WhatsApp before check-in.</li>
+          </ul>
+        </div>
+
+        <form id="prearrival-form" class="pass-card">
+          <div class="card-head">
+            <span class="card-title">Guest Pre-Arrival Pass</span>
+            <span class="pill-soft">Demo Preview</span>
+          </div>
+          <div class="form-grid">
+            <div class="field field--full">
+              <label for="guest-name">Guest full name</label>
+              <input id="guest-name" type="text" value="Claire &amp; Thomas Bennett" required>
+            </div>
+            <div class="field">
+              <label for="arrival-info">Flight / Ferry ref</label>
+              <input id="arrival-info" type="text" value="BA 680 · 21:40" required>
+            </div>
+            <div class="field">
+              <label for="arrival-pref">Preferred add-on</label>
+              <select id="arrival-pref">
+                <option value="Private Port/Airport Transfer">Airport / Port Transfer</option>
+                <option value="Late Self Check-in (22:00+)">Late Check-in (22:00+)</option>
+                <option value="Private Sunset Catamaran">Sunset Catamaran Inquiry</option>
+                <option value="Early Check-in Request">Early Check-in Request</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Generate Arrival Summary</button>
+          <div class="pass-output" aria-live="polite">
+            <strong id="pass-title">Ready to preview guest pass</strong>
+            <span id="pass-body">Submit above to generate a reception-ready arrival confirmation card.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Interactive Hospitality Demo by Rafail Vasilakis &middot; No cookies, no backend tracking</span>
+      <div class="footer-links">
+        <a href="https://rafail-vasilakis.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://rafail-vasilakis.github.io/aegean-drive-demo/" target="_blank" rel="noopener">Car Rental Demo</a>
+        <a href="mailto:vasilakisrafail@gmail.com">vasilakisrafail@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
